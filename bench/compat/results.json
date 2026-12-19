@@ -1,6 +1,6 @@
 {
   "cli": "@rehearse/cli@latest",
-  "ran_at": "2026-12-18T07:12:57.590Z",
+  "ran_at": "2026-12-19T07:10:54.787Z",
   "passed": 10,
   "total": 10,
   "score": 1,
@@ -10,21 +10,21 @@
       "expected": "pass",
       "pass": true,
       "reason": "exit=0",
-      "durationMs": 7134
+      "durationMs": 7578
     },
     {
       "name": "kleur",
       "expected": "no-eloop",
       "pass": true,
       "reason": "no ELOOP in log (worktree fix held)",
-      "durationMs": 4153
+      "durationMs": 4865
     },
     {
       "name": "is-plain-obj",
       "expected": "pass",
       "pass": true,
       "reason": "exit=0",
-      "durationMs": 54499
+      "durationMs": 59891
     },
     {
       "name": "workflow-dispatch-input",
@@ -38,42 +38,42 @@
       "expected": "pass",
       "pass": true,
       "reason": "exit=0",
-      "durationMs": 475
+      "durationMs": 514
     },
     {
       "name": "matrix-include-exclude",
       "expected": "pass",
       "pass": true,
       "reason": "exit=0",
-      "durationMs": 610
+      "durationMs": 626
     },
     {
       "name": "cache-hashfiles",
       "expected": "pass",
       "pass": true,
       "reason": "exit=0",
-      "durationMs": 490
+      "durationMs": 515
     },
     {
       "name": "nested-reusable",
       "expected": "known-fail",
       "pass": true,
       "reason": "known-fail (exit=1; tracked compat gap, see fixture rationale)",
-      "durationMs": 490
+      "durationMs": 511
     },
     {
       "name": "composite-of-composite",
       "expected": "known-fail",
       "pass": true,
       "reason": "known-fail (exit=1; tracked compat gap, see fixture rationale)",
-      "durationMs": 471
+      "durationMs": 502
     },
     {
       "name": "services-postgres",
       "expected": "pass",
       "pass": true,
       "reason": "exit=0",
-      "durationMs": 21061
+      "durationMs": 19891
     }
   ]
 }
