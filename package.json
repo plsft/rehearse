@@ -27,7 +27,7 @@
     "@rehearse/ci": "workspace:*",
     "@types/node": "^26.6.3",
     "prettier": "^3.9.9",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "turbo": "^2.11.4",
     "typescript": "^7.0.2",
     "vitest": "^5.0.2"

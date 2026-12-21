@@ -22,9 +22,9 @@
   },
   "dependencies": {
     "@rehearse/ci": "workspace:*",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "picocolors": "^1.1.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
