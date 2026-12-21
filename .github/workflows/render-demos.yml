@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: charmbracelet/vhs-action@v2
+      - uses: charmbracelet/vhs-action@v3
         # The action installs vhs + ttyd + ffmpeg + JetBrains Mono on
         # its own. Pre-installing any of them races with the action's
         # installer, which is why earlier attempts failed at "Failed to
